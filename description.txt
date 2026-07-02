@@ -1,0 +1,16 @@
+This mod aims to solve a simple problem, only having a copper shortsword at the start of the game to defend yourself, for playthroughs with other classes you are left to struggle until you can obtain a starting weapon from chests or crafting, well no more!
+
+Introducing a starting weapon for each class, crafted with just 10 wood you'll be able to obtain whatever weapon you want as soon as you chop down your first tree.
+
+Features
+-4 new early game weapons and an extra when used with Calamity
+
+Changelog for v0.1.3
+-Added Calamity compatability for the rogue class
+
+Changelog for v0.1.5
+-Resprited Grass Whip
+-Added tooltips for all weapons 
+
+Changelog for v.0.1.7
+-Resprited vanilla class weapons to match the quality of the Wooden Dagger (Credit to Dandy6_ on discord for the brilliant sprites)

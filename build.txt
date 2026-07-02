@@ -1,0 +1,4 @@
+displayName = Starting Class Weapons
+author = thebaggutegamer
+version = 0.1.7
+weakReferences = CalamityMod

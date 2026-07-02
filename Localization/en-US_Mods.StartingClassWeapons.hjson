@@ -1,0 +1,53 @@
+Items: {
+	StickGun: {
+		DisplayName: Stick Gun
+		Tooltip: ""
+	}
+
+	WandOfPlanting: {
+		DisplayName: Wand Of Planting
+		Tooltip: ""
+	}
+
+	WoodenStick: {
+		DisplayName: Wooden Stick
+		Tooltip: ""
+	}
+
+	GrassWhip: {
+		Tooltip: ""
+		DisplayName: Grass Whip
+	}
+
+	WoodenDagger: {
+		DisplayName: Wooden Dagger
+		Tooltip: ""
+	}
+
+	Lightsaber: {
+		Tooltip: ""
+		DisplayName: Lightsaber
+	}
+}
+
+Projectiles: {
+	WoodenStickSwingProjectile.DisplayName: Wooden Stick Swing Projectile
+	GrassWhipProjectile.DisplayName: Grass Whip Projectile
+	WoodenDaggerProj.DisplayName: Wooden Dagger Proj
+	Rogue.WoodenDaggerProj.DisplayName: Wooden Dagger Proj
+
+	Melee: {
+		LightsaberProj.DisplayName: Lightsaber Proj
+		PhasesaberB.DisplayName: Phasesaber B
+		PhasesaberG.DisplayName: Phasesaber G
+		PhasesaberO.DisplayName: Phasesaber O
+		PhasesaberP.DisplayName: Phasesaber P
+		PhasesaberR.DisplayName: Phasesaber R
+		PhasesaberW.DisplayName: Phasesaber W
+		PhasesaberY.DisplayName: Phasesaber Y
+	}
+
+	LightsaberSwing.DisplayName: Lightsaber Swing
+	SniperEffectProj.DisplayName: Sniper Effect Proj
+	Ricosshot.DisplayName: Ricosshot
+}

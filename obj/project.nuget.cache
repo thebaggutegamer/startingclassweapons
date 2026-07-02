@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "6mcRm2dQxjU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\brayd\\OneDrive\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\StartingClassWeapons\\StartingClassWeapons.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\brayd\\.nuget\\packages\\tmodloader.codeassist\\0.1.5\\tmodloader.codeassist.0.1.5.nupkg.sha512"
+  ],
+  "logs": []
+}
